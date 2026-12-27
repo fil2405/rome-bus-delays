@@ -1,5 +1,4 @@
 *:Zone.Identifier
 .venv/
-gtfs/
-gtfs.zip
+data/
 .env
